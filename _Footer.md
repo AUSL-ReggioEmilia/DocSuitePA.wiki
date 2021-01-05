@@ -1,0 +1,1 @@
+![](https://www.ausl.re.it/sites/all/themes/ausl_re/logo.png)
