@@ -4,5 +4,5 @@ Lo scopo del documento è quello di fornire una indicazione sulla architettura d
 della componente esterna di visualizzazione dei documenti (ExternalViewer)
 e di colloquio con il motore di workflow di DocSuite PA.
 
-https://github.com/AUSL-ReggioEmilia/DocSuitePA/blob/master/DOCS/AT%20-%20DSW%20Integrazioni%20gestionali%20-%20Light.pdf
+https://github.com/AUSL-ReggioEmilia/DocSuitePA/blob/master/AT%20-%20Integrazioni%20DocSuite%20PA%20e%20Open.pdf
 
