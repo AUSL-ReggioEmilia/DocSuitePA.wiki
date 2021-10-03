@@ -37,7 +37,7 @@ associate ai messaggi scambiati tra le Pubbliche Amministrazioni” è abrogata 
 
 ***
 # [Codice dell'Amministrazione Digitale (CAD)](https://www.agid.gov.it/it/agenzia/strategia-quadro-normativo/codice-amministrazione-digitale)
-Il CAD rappresenta la norma centrale e di riferimento per la digitalizzazione della nostra pubblica amministrazione. La sopracitate Linee Guida Le  contengono le regole tecniche sugli ambiti disciplinati dalle seguenti disposizioni del CAD:
+Il CAD rappresenta la norma centrale e di riferimento per la digitalizzazione della nostra pubblica amministrazione. La sopracitate Linee Guida  contengono le regole tecniche sugli ambiti disciplinati dalle seguenti disposizioni del CAD:
 
 * Art. 20, Validità ed efficacia probatoria dei documenti informatici, fatte salve le norme in materia di generazione, apposizione e verifica di 
 * qualsiasi tipo di firma elettronica
