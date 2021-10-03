@@ -1,7 +1,22 @@
 # Vigente
 ## **Linee Guida sulla formazione, gestione e conservazione dei documenti informatici** 
 
-L'obiettivo generale del documento è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. A partire dalla data di applicazione delle presenti Linee Guida, sono abrogati:
+L'obiettivo generale delle Linee Guida è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. Costituiscono parte integrante delle Linee Guida i seguenti allegati: 
+
+1. Glossario dei termini e degli acronimi
+
+2. Formati di file e riversamento
+
+3. Certificazione di processo 
+
+4. Standard e specifiche tecniche
+
+5. Metadati 
+
+6. Comunicazione tra AOO di Documenti Amministrativi Protocollati, che sostituisce la 
+circolare 60/2013 dell’AgID.
+
+A partire dalla data di applicazione delle presenti Linee Guida, sono abrogati:
 
 • il DPCM 13 novembre 2014, contenente “Regole tecniche in materia di formazione, 
 trasmissione, copia, duplicazione, riproduzione e validazione temporale dei documenti 
