@@ -1,18 +1,13 @@
 # Vigente
-## **Linee Guida sulla formazione, gestione e conservazione dei documenti informatici** 
-
+## **[Linee Guida sulla formazione, gestione e conservazione dei documenti informatici](https://www.agid.gov.it/sites/default/files/repository_files/linee_guida_sul_documento_informatico.pdf)** 
+ 
 L'obiettivo generale delle Linee Guida è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. Costituiscono parte integrante delle Linee Guida i seguenti allegati: 
 
 1. Glossario dei termini e degli acronimi
-
 2. Formati di file e riversamento
-
 3. Certificazione di processo 
-
 4. Standard e specifiche tecniche
-
 5. Metadati 
-
 6. Comunicazione tra AOO di Documenti Amministrativi Protocollati, che sostituisce la 
 circolare 60/2013 dell’AgID.
 
@@ -30,20 +25,43 @@ Per quanto concerne il DPCM 3 dicembre 2013, contenente “Regole tecniche per i
 informatico”, a partire dalla data di applicazione delle presenti Linee guida sono abrogate tutte le 
 disposizioni fatte salve le seguenti: 
 
-• art. 2 comma 1, Oggetto e ambito di applicazione;
-
-• art. 6, Funzionalità;
-
-• art. 9, Formato della segnatura di protocollo;
-
-• art. 18 commi 1 e 5, Modalità di registrazione dei documenti informatici;
-
-• art. 20, Segnatura di protocollo dei documenti trasmessi;
-
-• art. 21, Informazioni da includere nella segnatura.
+* art. 2 comma 1, Oggetto e ambito di applicazione;
+* art. 6, Funzionalità;
+* art. 9, Formato della segnatura di protocollo;
+* art. 18 commi 1 e 5, Modalità di registrazione dei documenti informatici;
+* art. 20, Segnatura di protocollo dei documenti trasmessi;
+* art. 21, Informazioni da includere nella segnatura.
 Sempre a far data dalla data di applicazione delle presenti Linee guida, la circolare n. 60 del 23 gennaio 
 2013 dell’AgID in materia di “Formato e definizione dei tipi di informazioni minime ed accessorie 
 associate ai messaggi scambiati tra le Pubbliche Amministrazioni” è abrogata e sostituita dall’allegato 
 6 “Comunicazione tra AOO di documenti amministrativi protocollati” del presente documento.
 
-**Il testo integrale delle Linee Guida è disponibile sul sito AgID cliccando [qui]**(https://www.agid.gov.it/sites/default/files/repository_files/linee_guida_sul_documento_informatico.pdf)
+***
+# [Codice dell'Amministrazione Digitale (CAD)](https://www.agid.gov.it/it/agenzia/strategia-quadro-normativo/codice-amministrazione-digitale)
+Il CAD rappresenta la norma centrale e di riferimento per la digitalizzazione della nostra pubblica amministrazione. La sopracitate Linee Guida Le  contengono le regole tecniche sugli ambiti disciplinati dalle seguenti disposizioni del CAD:
+
+* Art. 20, Validità ed efficacia probatoria dei documenti informatici, fatte salve le norme in materia di generazione, apposizione e verifica di 
+* qualsiasi tipo di firma elettronica
+* Art. 21, Ulteriori disposizioni relative ai documenti informatici, sottoscritti con firma elettronica avanzata, qualificata o digitale
+* Art. 22, commi 2 e 3, Copie informatiche di documenti analogici
+* Art. 23, Copie analogiche di documenti informatici
+* Art. 23-bis, Duplicati e copie informatiche di documenti informatici
+* Art. 23-ter, Documenti amministrativi informatici
+* Art. 23-quater, Riproduzioni informatiche
+* Art. 34, Norme particolari per le Pubbliche Amministrazioni
+* Art. 40, Formazione di documenti informatici
+* Art. 40-bis, Protocollo informatico
+* Art. 41, Procedimento e fascicolo informatico
+* Art. 42, Dematerializzazione dei documenti delle Pubbliche Amministrazioni
+* Art. 43, Conservazione ed esibizione dei documenti
+* Art. 44, Requisiti per la conservazione dei documenti informatici
+* Art. 45, Valore giuridico della trasmissione
+* Art. 46, Dati particolari contenuti nei documenti trasmessi
+* Art. 47, Trasmissione dei documenti tra le Pubbliche Amministrazioni
+* Art. 49, Segretezza della corrispondenza trasmessa per via telematica
+* Art. 50, Disponibilità dei dati delle Pubbliche Amministrazioni
+* Art. 51, Sicurezza e disponibilità dei dati, dei sistemi e delle infrastrutture delle Pubbliche Amministrazioni
+* Art. 64-bis, Accesso telematico ai servizi della Pubblica Amministrazione
+* Art. 65, Istanze e dichiarazioni presentate alle Pubbliche Amministrazioni per via telematica
+
+**L'ultima versione del CAD è disponibile al seguente indirizzo [www.visualcad.it](http://www.visualcad.it/)**
