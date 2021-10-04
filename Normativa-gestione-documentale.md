@@ -1,6 +1,7 @@
 # **[Linee Guida sulla formazione, gestione e conservazione dei documenti informatici](https://www.agid.gov.it/sites/default/files/repository_files/linee_guida_sul_documento_informatico.pdf)** 
  
-L'obiettivo generale delle Linee Guida è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. Costituiscono parte integrante delle Linee Guida i seguenti allegati: 
+L'obiettivo generale delle Linee Guida è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. Sono indirizzate alle pubbliche amministrazioni, enti gestori di pubblici servizi, società a controllo pubblico, privati (per le parti di competenza) e soggetti privati che erogano servizi alla PA (in ottemperanza a quanto previsto nell'art. 2 commi 2 e 3 del Codice dell'Amministrazione Digitale). Aggiornano le regole tecniche attualmente in vigore sulla formazione, protocollazione gestione e conservazione dei documenti informatici, già precedentemente regolate nei DPCM del 2013 e 2014, forniscono una cornice unica di regolamentazione per le regole tecniche e le circolari in materia, in coerenza con le discipline dei beni culturali.
+Costituiscono parte integrante delle Linee Guida i seguenti allegati: 
 
 1. Glossario dei termini e degli acronimi
 2. Formati di file e riversamento
@@ -64,3 +65,9 @@ Il CAD rappresenta la norma centrale e di riferimento per la digitalizzazione de
 * Art. 65, Istanze e dichiarazioni presentate alle Pubbliche Amministrazioni per via telematica
 
 **L'ultima versione del CAD è disponibile al seguente indirizzo [www.visualcad.it](http://www.visualcad.it/)**
+
+***
+# Decreto del Presidente della Repubblica 28 dicembre 2000, n. 445 Testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa [(TUDA)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445!vig)
+Le norme del testo unico disciplinano la formazione, il rilascio, la tenuta e la conservazione, la gestione, la trasmissione di atti e documenti da parte di organi della pubblica amministrazione; disciplinano altresì la produzione di atti e documenti agli organi della pubblica amministrazione nonché ai gestori di pubblici servizi nei rapporti tra loro e in quelli con l'utenza, e ai privati.
+
+L'ultima versione del documento si trova al seguente indirizzo [https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445!vig](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445!vig)
