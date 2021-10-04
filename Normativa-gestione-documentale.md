@@ -71,3 +71,15 @@ Il CAD rappresenta la norma centrale e di riferimento per la digitalizzazione de
 Le norme del testo unico disciplinano la formazione, il rilascio, la tenuta e la conservazione, la gestione, la trasmissione di atti e documenti da parte di organi della pubblica amministrazione; disciplinano altresì la produzione di atti e documenti agli organi della pubblica amministrazione nonché ai gestori di pubblici servizi nei rapporti tra loro e in quelli con l'utenza, e ai privati.
 
 L'ultima versione del documento si trova al seguente indirizzo [https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445!vig](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445!vig)
+
+# [Regolamento sui criteri per la fornitura dei servizi di conservazione dei documenti informatici](https://www.agid.gov.it/sites/default/files/repository_files/regolamento_sui_criteri_di_conservazione.pdf)
+
+Con Determinazione n. 455/2021 è stato adottato il Regolamento che definisce i nuovi criteri per la fornitura del servizio di conservazione dei documenti informatici, fissando in un apposito allegato i requisiti generali nonché i requisiti di qualità, di sicurezza e organizzazione necessari per la fornitura del servizio.
+
+Il Regolamento integra  quanto già definito nell’ambito delle Linee guida sulla formazione, gestione e conservazione del documento informatico, emanate a settembre 2020.
+
+ Composto di due allegati tecnici, il Regolamento è emanato secondo quanto previsto dall’articolo 34, comma 1-bis del decreto legislativo n. 82/2005, come integrato e modificato dal Decreto Semplificazione (D.L. 76/2020), convertito con Legge n. 120/2020 ed entrerà in vigore il 1° gennaio 2022, data a partire dalla quale è abrogata la circolare n. 65/2014.
+
+## [Allegato A - Requisiti per l'erogazione del servizio di conservazione per conto delle pubbliche amministrazioni](https://www.agid.gov.it/sites/default/files/repository_files/allegato_a_.pdf)
+
+## [Allegato B - Piano di cessazione del servizio di conservazione  dei documenti digitali](https://www.agid.gov.it/sites/default/files/repository_files/allegato_b_-_piano_di_cessazione_.pdf)
