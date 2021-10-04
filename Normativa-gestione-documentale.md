@@ -3,13 +3,14 @@
 L'obiettivo generale delle Linee Guida è la semplificazione della gestione complessiva del documento informatico attraverso una visione d’insieme che aggrega in un “corpo unico” materie prima disciplinate separatamente. Sono indirizzate alle pubbliche amministrazioni, enti gestori di pubblici servizi, società a controllo pubblico, privati (per le parti di competenza) e soggetti privati che erogano servizi alla PA (in ottemperanza a quanto previsto nell'art. 2 commi 2 e 3 del Codice dell'Amministrazione Digitale). Aggiornano le regole tecniche attualmente in vigore sulla formazione, protocollazione gestione e conservazione dei documenti informatici, già precedentemente regolate nei DPCM del 2013 e 2014, forniscono una cornice unica di regolamentazione per le regole tecniche e le circolari in materia, in coerenza con le discipline dei beni culturali.
 Costituiscono parte integrante delle Linee Guida i seguenti allegati: 
 
-1. Glossario dei termini e degli acronimi
-2. Formati di file e riversamento
-3. Certificazione di processo 
-4. Standard e specifiche tecniche
-5. Metadati 
-6. Comunicazione tra AOO di Documenti Amministrativi Protocollati, che sostituisce la 
-circolare 60/2013 dell’AgID.
+### 1. [Glossario dei termini e degli acronimi](https://www.agid.gov.it/sites/default/files/repository_files/allegato_1_glossario_dei_termini_e_degli_acronimi.pdf)
+### 2. [Formati di file e riversamento](https://www.agid.gov.it/sites/default/files/repository_files/allegato_2_formati_di_file_e_riversamento.pdf)
+### 3. [Certificazione di processo](https://www.agid.gov.it/sites/default/files/repository_files/allegato_3_certificazione_di_processo.pdf)
+### 4. [Standard e specifiche tecniche](https://www.agid.gov.it/sites/default/files/repository_files/allegato_4_standard_e_specifiche_tecniche.pdf)
+### 5. [Metadati](https://www.agid.gov.it/sites/default/files/repository_files/all.5_metadati.pdf) 
+### 6. [Comunicazione tra AOO di Documenti Amministrativi Protocollati](https://www.agid.gov.it/sites/default/files/repository_files/all.6_comunicazione_tra_aoo_di_documenti_amministrativi_protocollati.pdf)
+
+L'allegato 6 sostituisce la circolare 60/2013 dell’AgID.
 
 A partire dalla data di applicazione delle presenti Linee Guida, sono abrogati:
 
