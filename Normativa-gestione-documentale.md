@@ -96,3 +96,9 @@ Tale decreto fa riferimento alla dematerializzazione dei documenti fiscalmente r
 # [Interpello Agenzia delle Entrate articolo 11, comma 1, lett. a), legge 27 luglio 2000, n. 212 - Tenuta e conservazione dei documenti informatici fiscalmente rilevanti](https://www.agenziaentrate.gov.it/portale/documents/20143/0/Risposta_236_09.04.2021.pdf/dde59320-bdef-f395-3930-ccc0a150719e)
 
 Tale interpello rinnova l'obbligo della conservazione digitale dei documenti fiscalmente rilevanti.
+
+# [Revisione e semplificazione delle disposizioni in materia di prevenzione della corruzione, pubblicità e trasparenza in materia di riorganizzazione delle amministrazioni pubbliche FOIA - Freedom of Information Act](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-05-25;97)
+
+Tale Decreto è correttivo della legge 6 novembre 2012, n. 190 e del decreto legislativo 14 marzo 2013, n. 33, ai sensi dell'articolo 7 della legge 7 agosto 2015, n. 124, in materia di riorganizzazione delle amministrazioni pubbliche.
+Il Decreto n. 33 del 14 marzo 2013 "Riordino della disciplina riguardante il diritto di accesso civico e gli obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni" può essere ritrovato al seguente indirizzo https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33!vig=
+
