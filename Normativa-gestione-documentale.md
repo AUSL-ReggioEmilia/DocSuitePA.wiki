@@ -97,8 +97,7 @@ Tale decreto fa riferimento alla dematerializzazione dei documenti fiscalmente r
 
 Tale interpello rinnova l'obbligo della conservazione digitale dei documenti fiscalmente rilevanti.
 
-# [Revisione e semplificazione delle disposizioni in materia di prevenzione della corruzione, pubblicità e trasparenza in materia di riorganizzazione delle amministrazioni pubbliche FOIA - Freedom of Information Act](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-05-25;97)
+# [Revisione e semplificazione delle disposizioni in materia di prevenzione della corruzione, pubblicità e trasparenza in materia di riorganizzazione delle amministrazioni pubbliche FOIA - Freedom of Information Act Decreto legislativo del 25 maggio 2016, n. 97](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-05-25;97)
 
-Tale Decreto è correttivo della legge 6 novembre 2012, n. 190 e del decreto legislativo 14 marzo 2013, n. 33, ai sensi dell'articolo 7 della legge 7 agosto 2015, n. 124, in materia di riorganizzazione delle amministrazioni pubbliche.
+Tale Decreto è correttivo della legge 6 novembre 2012, n. 190 e del decreto legislativo 14 marzo 2013, n. 33, ai sensi dell'articolo 7 della legge 7 agosto 2015, n. 124, in materia di riorganizzazione delle amministrazioni pubbliche. La normativa cosiddetta FOIA (Freedom of Information Act è parte integrante della riforma della pubblica amministrazione.
 Il Decreto n. 33 del 14 marzo 2013 "Riordino della disciplina riguardante il diritto di accesso civico e gli obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni" può essere ritrovato al seguente indirizzo https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33!vig=
-
