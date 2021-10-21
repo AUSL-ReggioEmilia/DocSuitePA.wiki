@@ -84,3 +84,15 @@ Il Regolamento integra  quanto già definito nell’ambito delle Linee guida sul
 ## [Allegato A - Requisiti per l'erogazione del servizio di conservazione per conto delle pubbliche amministrazioni](https://www.agid.gov.it/sites/default/files/repository_files/allegato_a_.pdf)
 
 ## [Allegato B - Piano di cessazione del servizio di conservazione  dei documenti digitali](https://www.agid.gov.it/sites/default/files/repository_files/allegato_b_-_piano_di_cessazione_.pdf)
+
+# [Codice dei Beni Culturali e del Paesaggio - Decreto Legislativo 22 gennaio 2004, n. 42 e s.m.i. –  modifiche introdotte dal D.L. 16 luglio 2020, n. 76 così come modificato dalla Legge 11 settembre 2020, n. 120](https://www.altalex.com/documents/codici-altalex/2014/11/20/codice-dei-beni-culturali-e-del-paesaggio)
+
+Il codice individua la necessità di preservare il patrimonio culturale italiano. Esso definisce come bene culturale le cose immobili e mobili che presentano interesse artistico, storico, archeologico o etnoantropologico; rientrano, inoltre, in tale definizione i beni architettonici, le raccolte di istituzioni culturali **(quali museali, archivi e biblioteche)**, i beni naturalistici (quali i beni mineralogici, petrografici, paleontologici e botanici) e storico scientifici, le carte geografiche, nonché materiale fotografico (fotografia e negativo) e audio-visivo (pellicola cinematografica). Vengono altresì considerati di interesse culturale i beni immateriali e i beni paesaggistici.
+
+# [Decreto del Ministero dell'Economia e delle Finanze del 17 giugno 2014 - Agenzia delle Entrate](https://www.gazzettaufficiale.it/eli/id/2014/06/26/14A04778/sg)
+
+Tale decreto fa riferimento alla dematerializzazione dei documenti fiscalmente rilevanti e alla loro metadatazione. Definisce le modalità di assolvimento degli obblighi fiscali relativi ai documenti informatici ed alla loro riproduzione su diversi tipi di supporto, abrogando il DMEF 23 gennaio 2004.
+
+# [Interpello Agenzia delle Entrate articolo 11, comma 1, lett. a), legge 27 luglio 2000, n. 212 - Tenuta e conservazione dei documenti informatici fiscalmente rilevanti](https://www.agenziaentrate.gov.it/portale/documents/20143/0/Risposta_236_09.04.2021.pdf/dde59320-bdef-f395-3930-ccc0a150719e)
+
+Tale interpello rinnova l'obbligo della conservazione digitale dei documenti fiscalmente rilevanti.
